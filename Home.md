@@ -1,6 +1,6 @@
-Welcome to the Group-8 wiki!
+## Welcome to the Group-8 wiki!
 
-## MEETING TIMES ## 
+## MEETING TIMES 
 
 Times group met 
 1. 2 hour(s) - 1/28/22 Group discuss and reviewed the SRS document and requirement for Sprint 1. 
