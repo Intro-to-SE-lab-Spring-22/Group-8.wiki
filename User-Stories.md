@@ -19,3 +19,5 @@ The user would like to edit their account. So the information of that user will 
 * Feature Type: Core
 * Priority : High
 * Risk : High
+
+### User Sub Story 3: Edit Account
