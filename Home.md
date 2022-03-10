@@ -7,3 +7,6 @@ Times group met
 1. 1 hour(s) - 2022-02-04 Group worked on SRS document for Sprint 1 
 1. 3 hour(s) - 2022-02-11 Group finalized the SRS document for Sprint 1 and updated the GitHub repo
 1. 2.5 hour(s) - 2022-02-18 Group added repo map, worked on autoload process, improved scripts, first draft of class diagram, implemented basic session management and roots of authentication
+1. 2 hour(s) - 2022-02-25  Group drafted the CSS and HTML for the website, Drafted Schematic for how the pages should connect. 
+1. 4 hour(s) - 2022-03-04 Group created MySQL database. Linking of database to the Login.php and Register.php pages. Added page links to the button on index.php (register goes to register.php, login to login, etc.)
+1. 4 hour(s) - 2022-03-05 Group tested MySQL database. Fixed issues relating to the login and register pages. 
