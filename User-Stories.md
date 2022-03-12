@@ -26,13 +26,13 @@ The user would like to edit their account. So the information of that user will 
 page to edit
 general user information 
 
-# User Story 4: Sign In
+# User Story 4: Log In
 The user will sign in using ID and password.
 * Feature Type: Core
 * Priority: High
 * Risk: High
 
-# User Story 5: Sign Out
+# User Story 5: Log Out
 The user will sign out from a button to leave the web app.
 * Feature Type: Core
 * Priority: High
