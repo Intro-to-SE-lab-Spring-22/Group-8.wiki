@@ -10,3 +10,4 @@ Times group met
 1. 2 hour(s) - 2022-02-25  Group drafted the CSS and HTML for the website, Drafted Schematic for how the pages should connect. 
 1. 4 hour(s) - 2022-03-04 Group created MySQL database. Linking of database to the Login.php and Register.php pages. Added page links to the button on index.php (register goes to register.php, login to login, etc.)
 1. 4 hour(s) - 2022-03-05 Group tested MySQL database. Fixed issues relating to the login and register pages. 
+1. 4 hour(s) - 2022-03-10 Group meet at library to fix issues relating to database, reconfigured the server and fix redirecting issues on our website. Finalized all of sprint two; fixed up what we did not had in the deliverables and sent in the requested video as asked. Login page, register page and userpage all aligns with the database and it verify if the information on user is all complete for the time being for Sprint two.
