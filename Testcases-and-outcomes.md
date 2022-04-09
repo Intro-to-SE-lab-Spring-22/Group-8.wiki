@@ -9,7 +9,7 @@ Username and password was auto filled to check if the user will login into user 
 1. Login Failed
 Automatically fills in login in form with another set of incorrect user data. After that incorrect data was filled in, the page is submitted then reloads to the login page again.
 
-### 1. Register page test
+### 2. Register page test
 1. Register with incorrect credentials.
 Automatically puts in wrong credentials and tries to register. This won't let the user register and the reloads into the register page again.
 1. Register with someone's else credentials.
