@@ -17,7 +17,4 @@ Which passes the test.
 1. Register with someone's else credentials.
 Automatically puts in a valid credential but it is already in use. This won't let the user register and the page reloads into the register page again.
 Which passes the test.
-
-
-
-![image](https://user-images.githubusercontent.com/98436712/162554698-286c689c-5e04-4462-a38a-c88efbdc6463.png)
+![image](https://user-images.githubusercontent.com/98436712/162554981-29652773-9615-49bb-980a-9e1edf005fbb.png)
