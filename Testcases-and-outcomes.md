@@ -4,7 +4,7 @@ Each unique deliverables has two test written for it and below documents and exp
 
 ### 1. Login page Test
 1. Login Passed
-Automatically login using a successful login credentials.
-Correct username and password was auto filled to check if the user will login into user page after login page. Then after those credentials was filled in it auto logs into the website. Which passes the test.
+Automatically login using a wrong login credentials.
+Username and password was auto filled to check if the user will login into user page after login page. Then after those credentials was filled in it submits and reload the webpage. Which passes the test.
 1. Login Failed
-Automatically fills in login in form with incorrect user data. After that incorrect data was filled in, the page is submitted then reloads to the login page again.
+Automatically fills in login in form with another set of incorrect user data. After that incorrect data was filled in, the page is submitted then reloads to the login page again.
