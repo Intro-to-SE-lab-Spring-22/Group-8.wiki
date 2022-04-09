@@ -13,6 +13,8 @@ Automatically fills in login in form with another set of incorrect user data. Af
 1. Register with incorrect credentials.
 Automatically puts in wrong credentials and tries to register. This won't let the user register and the reloads into the register page again.
 1. Register with someone's else credentials.
-Automatically puts in a valid credential but it is already in use. This won't let the user register and the page reloads into the register page agian.
+Automatically puts in a valid credential but it is already in use. This won't let the user register and the page reloads into the register page again.
+
+
 
 ![image](https://user-images.githubusercontent.com/98436712/162554698-286c689c-5e04-4462-a38a-c88efbdc6463.png)
