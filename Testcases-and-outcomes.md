@@ -22,3 +22,5 @@ Which passes the test.
 ### 3. View post and Test post test
 1. Automatically logs in and view all the additional post from the users. This allows to see if the user can log in and if the user can view all the post that has been made. Which then passes the test.
 1. Automatically logs in and then tries to make a post which the test case will make post for the user. This allows to see if the user can log in and then if the user can make a post to the website. Which then passes the test.
+![image](https://user-images.githubusercontent.com/98436712/166089750-c33057d7-a2f4-4cbf-83d1-4b2a20f33a49.png)
+
