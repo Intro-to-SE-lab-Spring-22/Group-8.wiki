@@ -20,5 +20,5 @@ Which passes the test.
 ![image](https://user-images.githubusercontent.com/98436712/162554981-29652773-9615-49bb-980a-9e1edf005fbb.png)
 
 ### 3. View post and Test post test
-1. Automatically logs in and view all the additional post from the users. This allows to see if the user can log in and if the user can view all the post that has been made.
-1. Automatically logs in and then tries to make a post which the test case will make post for the user. This allows to see if the user can log in and then if the user can make a post to the website.
+1. Automatically logs in and view all the additional post from the users. This allows to see if the user can log in and if the user can view all the post that has been made. Which then passes the test.
+1. Automatically logs in and then tries to make a post which the test case will make post for the user. This allows to see if the user can log in and then if the user can make a post to the website. Which then passes the test.
